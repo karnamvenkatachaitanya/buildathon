@@ -1,0 +1,26 @@
+[2026-02-01T02:09:56.072Z] Request received at analyzeGrievance
+[2026-02-01T02:09:56.073Z] Running OCR on C:\Users\Dell\Desktop\BUILDATHON\server\uploads\1769911795944.png
+[2026-02-01T02:09:56.074Z] Executing Python script...
+[2026-02-01T02:10:40.815Z] OCR Output Length: 485
+[2026-02-01T02:10:40.816Z] OCR Output Content Preview: OF ANDHRA _ @dones ADANGAL (( pes :3062 2836 Gog& ...
+[2026-02-01T02:10:40.816Z] Sending to LLM...
+[2026-02-01T02:11:00.053Z] LLM Response: ```json
+{
+  "petitioner_name": "Ravi-Kumas",
+  "complaint_type": "Land Dispute",
+  "village": "Kanki...
+[2026-02-01T02:11:00.054Z] LLM Parse Success
+[2026-02-01T02:11:00.056Z] Response sent successfully
+[2026-02-01T03:44:48.949Z] Request received at analyzeGrievance
+[2026-02-01T03:44:48.951Z] Running OCR on C:\Users\Dell\Desktop\BUILDATHON\server\uploads\1769917488836.png
+[2026-02-01T03:44:48.952Z] Executing Python script...
+[2026-02-01T03:46:20.647Z] OCR Output Length: 370
+[2026-02-01T03:46:20.650Z] OCR Output Content Preview: GOgQ) Bdex @ &065 eneioo GOVERNMENT OF ANDHRA PRAD...
+[2026-02-01T03:46:20.651Z] Sending to LLM...
+[2026-02-01T03:46:57.882Z] LLM Response: ```json
+{
+  "petitioner_name": "GOgQ) Bdex",
+  "complaint_type": "General",
+  "village": "Unknown Vi...
+[2026-02-01T03:46:57.885Z] LLM Parse Success
+[2026-02-01T03:46:57.889Z] Response sent successfully

@@ -1,0 +1,5 @@
+paddlepaddle
+paddleocr
+torch
+gTTS
+requests
